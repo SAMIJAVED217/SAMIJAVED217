@@ -1,16 +1,18 @@
-## Hi there 👋
+# Muhammad Sami
 
-<!--
-**SAMIJAVED217/SAMIJAVED217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate researcher at MUROS Lab (Multi-Robot Systems Laboratory, Prof. Gyuho Eoh), Tech University of Korea. Mechatronics Engineering with a double major in Semiconductor Components and Equipment Control. Global Korea Scholarship scholar.
 
-Here are some ideas to get you started:
+## Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Multi-agent path finding (MAPF), now 3D MAPF for vehicles that drive and fly
+- How well large language models plan MAPF: poster at ICROS-KROS 2026, extended paper submitted to KRoC 2027
+
+## Projects
+
+- [aaip](https://github.com/SAMIJAVED217/aaip): drone fleet planning platform with a 3D MAPF solver (SIPP, ILP, DTAPP-IICR)
+- [wafer-transfer-robot](https://github.com/SAMIJAVED217/wafer-transfer-robot): SCARA wafer-transfer robot, 2026 competition (280 points, no wafers dropped)
+- [ALPHA](https://github.com/SAMIJAVED217/ALPHA): voice-first desktop assistant where risky actions need a person's approval
+
+I design these systems and build them with AI-assisted development (Claude), then test and verify them.
+
+[Portfolio with live demos](https://claude.ai/artifact/3aqU7Qfgi31q5YvDuUJTa3) · samijaved@tukorea.ac.kr

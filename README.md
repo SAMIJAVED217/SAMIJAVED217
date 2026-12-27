@@ -15,4 +15,4 @@ Undergraduate researcher at MUROS Lab (Multi-Robot Systems Laboratory, Prof. Gyu
 
 I design these systems and build them with AI-assisted development (Claude), then test and verify them.
 
-[Portfolio with live demos](https://claude.ai/artifact/3aqU7Qfgi31q5YvDuUJTa3) · samijaved@tukorea.ac.kr
+[Portfolio](https://samijaved217.github.io) ([한국어](https://samijaved217.github.io/#ko)) · [Résumé](https://samijaved217.github.io/resume.html) · samijaved@tukorea.ac.kr
